@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Report Generation</title>
+  <link rel="stylesheet" type="text/css" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Report Generation</h1>
+    <form id="reportForm">
+      <label for="reportNumber">Report Number:</label>
+      <input type="text" id="reportNumber" name="reportNumber">
+      <button type="submit">Generate Report</button>
+    </form>
+    <div id="pdfContainer">
+      <iframe id="pdfViewer" src="" frameborder="0"></iframe>
+      <div id="updateOptions">
+        <h2>Update PDF</h2>
+        <input type="file" id="pdfFileInput">
+        <button id="uploadBtn">Upload</button>
+        <button id="editBtn">Edit Content</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

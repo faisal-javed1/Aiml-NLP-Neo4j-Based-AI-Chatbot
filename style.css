@@ -1,0 +1,28 @@
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+#pdfContainer {
+  display: flex;
+}
+
+#pdfViewer {
+  flex: 1;
+  height: 600px;
+}
+
+#updateOptions {
+  flex: 1;
+  padding: 20px;
+  background-color: #f2f2f2;
+}
+
+#updateOptions h2 {
+  margin-top: 0;
+}
+
+#pdfFileInput {
+  margin-bottom: 10px;
+}
